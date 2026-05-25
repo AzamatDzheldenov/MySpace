@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мой пейдж</title>
+    <link rel="stylesheet" href="styles.css" /> 
+
+</head>
+<body>
+  <div class="site">
+    <header class="top-image">
+      <h1 class="logo">МОЙ УГОЛОК</h1>
+      <div class="under-logo">WEBLOUNGE</div>
+    </header>
+
+    <nav class="nav">
+      <a href="#home" data-page="home">Главное</a>
+      <a href="#posts" data-page="posts">Посты</a>
+      <a href="#bio" data-page="bio">Био</a>
+      <a href="#music" data-page="music">Музыка</a>
+      <a href="#wall" data-page="wall">Стена</a>
+    </nav>
+
+    <main class="content">
+      <section id="home" class="page-view">
+        <p class="hello">
+          Здарова, рад тебя видеть. Можешь посмотреть на обновдение в странице.<br>
+            Ну или посмотреть на камин :-).
+        </p>
+
+        <div class="fireplace">
+  <video src="камин.MP4" controls autoplay loop muted></video>
+</div>
+
+        <p class="small-note">* Я словил дереализацию и не знаю что делать * </p>
+
+        <div class="about-text">
+          <p>
+          Меня зовут Азамат. Ялюблю вайб кодить, очень люблю интерфейсы, книги, музыку, аниме, и вообще все, что может подарить ощущение уюта и тепла. Этот сайт — моя маленькая комната в интернете, где я делюсь мыслями, музыкой, экспериментами и просто всем, что мне нравится.
+          </p>
+          <p>
+           Я не стремлюсь к совершенству, мне просто хочется создать место, которое будет чувствоваться настоящим и живым. Как старые личные страницы, которые ты случайно находишь ночью и чувствуешь, что там кто-то действительно был. Спасибо, что заглянул!
+          </p>
+        </div>
+      </section>
+
+      <section id="posts" class="section page-view">
+        <h2>Posts</h2>
+        <div class="post">
+          <div class="post-title">26 мая 2026 — Первый пост</div>
+          <p>Сегодня я написал эту страницу, и мне очень нравится, как она выглядит.  Я так люблю такой вайб, мне иногда кажется, что я возвращаюсь в прошлое. И что ли там будто было теплее. Не потому что легче, а потому что будущее казалось другим.</p>
+        </div>
+        <div class="post">
+          <div class="post-title">Coding thought</div>
+          <p>На лоу кортизоле.</p>
+        </div>
+      </section>
+
+      <section id="bio" class="section page-view">
+        <h2>Bio</h2>
+        <p>Меня зовут Азамат. Я люблю вайб кодить, очень люблю интерфейсы, книги, музыку, аниме, и вообще все, что может подарить ощущение уюта и тепла.</p>
+        <p>Этот сайт — мое маленькое пространство в интернете, где я делюсь мыслями, музыкой, экспериментами и просто всем, что мне нравится.</p>
+      </section>
+
+      <section id="music" class="section page-view">
+      <div class="music-player">
+  <div class="vinyl-container">
+    <div class="vinyl" id="vinyl"></div>
+  </div>
+
+  <div class="music-info">
+    <p>Песня которую слушаю часто</p>
+
+    <audio id="audio" controls>
+      <source src="music/Silent Hill 2 - Promise (Reprice).mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
+      </section>
+
+    <section id="wall" class="section page-view">
+  <h2>Записная книжка</h2>
+  <p>Оставь запись: можно написать текст или нарисовать маленький рисунок.</p>
+
+  <form class="notebook-form" id="notebookForm">
+    <input id="noteName" maxlength="24" placeholder="от кого запись" required>
+
+    <textarea id="noteText" maxlength="220" placeholder="текст записи..."></textarea>
+
+    <div class="draw-box">
+      <canvas id="drawCanvas" width="420" height="220"></canvas>
+      <div class="draw-tools">
+        <button type="button" id="clearCanvas">стереть рисунок</button>
+      </div>
+    </div>
+
+    <button type="submit">оставить запись</button>
+  </form>
+
+  <div id="notebookEntries"></div>
+</section>
+    </main>
+
+    <footer>
+      © 2026 Azamat's Web Lounge · <span class="blink">67</span>
+    </footer>
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
